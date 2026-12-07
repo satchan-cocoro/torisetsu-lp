@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027年 運気カレンダー お申し込み｜さっちゃん</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="毎月30分の作戦会議つき「2027年 運気カレンダー」のお申し込みページです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1a2744; --navy-light:#2c3e6b; --gold:#c9a96e; --gold-light:#e8d5b0; --gold-pale:#faf5eb;
+    --cream:#fdfaf4; --text:#1a2744; --mid:#4a5568; --soft:#718096; --border:#e2d9c8; --err:#b5473a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Noto Sans JP',sans-serif;color:var(--text);background:var(--cream);line-height:1.8;}
+  .mincho{font-family:'Shippori Mincho',serif;}
+  header{text-align:center;padding:48px 20px 28px;background:linear-gradient(160deg,#f5f0e8 0%,#eae6f0 50%,#e8eef8 100%);}
+  header .badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);background:var(--gold-pale);
+    font-size:12px;letter-spacing:.15em;padding:4px 16px;border-radius:50px;margin-bottom:14px;font-family:'Shippori Mincho',serif;}
+  header h1{font-family:'Shippori Mincho',serif;font-size:26px;line-height:1.5;}
+  header h1 span{color:var(--gold);}
+  header p{font-size:14px;color:var(--mid);margin-top:10px;}
+  .wrap{max-width:640px;margin:0 auto;padding:24px 16px 60px;}
+  .card{background:#fff;border:1px solid var(--border);border-radius:18px;padding:26px 20px;margin-bottom:22px;
+    box-shadow:0 4px 18px rgba(26,39,68,.05);}
+  .card h2{font-family:'Shippori Mincho',serif;font-size:19px;margin-bottom:4px;display:flex;align-items:center;gap:10px;}
+  .card h2 .no{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;
+    background:var(--navy);color:#fff;font-size:14px;font-family:'Noto Sans JP',sans-serif;}
+  .lead{font-size:13px;color:var(--soft);margin-bottom:6px;}
+  label.q{display:block;font-weight:700;font-size:15px;margin:20px 0 6px;}
+  .req,.opt{font-size:11px;font-weight:500;margin-left:8px;padding:1px 8px;border-radius:50px;vertical-align:2px;}
+  .req{background:var(--navy);color:#fff;}
+  .opt{background:#eef0f4;color:var(--soft);}
+  .note{font-size:12px;color:var(--soft);margin:-2px 0 8px;}
+  input[type=text],input[type=email],input[type=date],input[type=time],select,textarea{
+    width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:#fff;color:var(--text);}
+  textarea{min-height:110px;resize:vertical;}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--gold-light);border-color:var(--gold);}
+  .seg{display:flex;gap:10px;flex-wrap:wrap;}
+  .seg button{flex:1;}
+  .seg button{font:inherit;font-size:14px;padding:9px 14px;border:1px solid var(--border);border-radius:50px;background:#fff;
+    color:var(--mid);cursor:pointer;}
+  .seg button.on{background:var(--navy);border-color:var(--navy);color:#fff;}
+  .person{border:1px solid var(--gold-light);border-radius:16px;padding:20px 16px;margin-top:18px;background:var(--gold-pale);}
+  .person .head{display:flex;justify-content:space-between;align-items:center;}
+  .person .head b{font-family:'Shippori Mincho',serif;font-size:17px;}
+  .person .rm{font:inherit;font-size:12px;color:var(--soft);background:none;border:none;text-decoration:underline;cursor:pointer;}
+  .person input,.person select,.person textarea{background:#fff;}
+  .timeRow{display:flex;gap:12px;align-items:center;}
+  .timeRow input{flex:1;}
+  .timeRow label{font-size:13px;color:var(--mid);white-space:nowrap;display:flex;align-items:center;gap:6px;}
+  .add{display:block;width:100%;margin-top:16px;font:inherit;font-size:15px;padding:14px;border:1.5px dashed var(--gold);
+    border-radius:14px;background:#fff;color:var(--navy);cursor:pointer;}
+  .gift{margin-top:12px;font-size:14px;background:var(--gold-pale);border-radius:12px;padding:12px 14px;}
+  .check{display:flex;gap:10px;align-items:flex-start;font-size:14px;cursor:pointer;margin-top:10px;}
+  .check input{width:20px;height:20px;margin-top:3px;flex:0 0 auto;accent-color:var(--navy);}
+  .total{display:flex;justify-content:space-between;align-items:baseline;background:var(--gold-pale);border-radius:14px;
+    padding:16px 18px;margin-top:6px;}
+  .total b{font-size:26px;font-family:'Shippori Mincho',serif;}
+  .total small{font-size:12px;color:var(--soft);}
+  .total s{font-size:14px;color:var(--soft);margin-right:6px;}
+  .confirm{font-size:13px;color:var(--mid);background:#f7f8fa;border-radius:12px;padding:14px 16px;margin-top:18px;}
+  .confirm li{margin-left:18px;}
+  .btn{display:block;width:100%;font:inherit;font-size:17px;font-weight:700;letter-spacing:.06em;padding:17px;border:none;
+    border-radius:50px;background:var(--gold);color:var(--navy);cursor:pointer;margin-top:22px;box-shadow:0 4px 18px rgba(201,169,110,.35);}
+  .btn:disabled{opacity:.6;cursor:default;}
+  .msg{margin-top:14px;padding:12px 14px;border-radius:12px;font-size:14px;background:#fbeeec;color:var(--err);}
+  .done{text-align:center;}
+  .done .mark{font-size:40px;color:var(--gold);}
+  .done h2{justify-content:center;font-size:22px;margin:6px 0 10px;}
+  .done p{font-size:14px;color:var(--mid);}
+  .done .box{background:var(--gold-pale);border-radius:14px;padding:16px;margin:18px 0;text-align:left;font-size:14px;}
+  .hide{display:none !important;}
+  footer{text-align:center;font-size:12px;color:var(--soft);padding:0 20px 40px;}
+  footer a{color:var(--soft);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge">ORDER FORM</div>
+  <h1><span>2027年 運気カレンダー</span><br>お申し込み</h1>
+  <p>毎月30分の作戦会議つき／ご本人＋ご家族4人まで<br>このページで送っても、まだお支払いは発生しません</p>
+</header>
+
+<div class="wrap" id="formArea">
+
+  <!-- 1. お申込者 -->
+  <section class="card">
+    <h2><span class="no">1</span>お申込者さまのこと</h2>
+    <label class="q">お名前<span class="req">必須</span></label>
+    <div class="note">お振り込みのお名前と合わせて確認します。本名でお願いします</div>
+    <input type="text" id="name" autocomplete="name" placeholder="髙橋 さつき">
+
+    <label class="q">メールアドレス<span class="req">必須</span></label>
+    <div class="note">お支払いのご案内と、カレンダーのPDFをここにお送りします</div>
+    <input type="email" id="email" autocomplete="email" inputmode="email" placeholder="satsuki@example.com">
+
+    <label class="q">SNSのアカウント名<span class="opt">任意</span></label>
+    <div class="note">メールが届かないときの連絡用です（例：Instagram satchan_cocoro）</div>
+    <input type="text" id="sns">
+  </section>
+
+  <!-- 2. カレンダーに入る人 -->
+  <section class="card">
+    <h2><span class="no">2</span>カレンダーに入る方</h2>
+    <p class="lead">1人目はご本人です。ご家族は4人まで、料金はそのままで一緒に入れられます。毎月のZoomはご本人とお話しします。</p>
+    <div id="people"></div>
+    <button type="button" class="add" id="addBtn">＋ 家族を追加する</button>
+  </section>
+
+  <!-- 3. 特典 -->
+  <section class="card">
+    <h2><span class="no">3</span>特典について</h2>
+    <label class="q">さっちゃんの「トリセツ鑑定書」をお持ちですか？<span class="req">必須</span></label>
+    <div class="seg" id="has">
+      <button type="button" data-v="持っている">持っている</button>
+      <button type="button" data-v="持っていない">持っていない</button>
+    </div>
+    <div class="gift hide" id="giftYes">🎁 特典：<b>2026年の振り返り</b><br>お手元の鑑定書をもとに、2026年がどんな1年だったかを読み解いてお届けします。</div>
+    <div class="gift hide" id="giftNo">🎁 特典：<b>プチ鑑定書</b><br>ご本人の性質がわかる、カレンダー用の小さな鑑定書をお届けします。</div>
+
+    <label class="q">2027年にやってみたいこと・気になっていること<span class="opt">任意</span></label>
+    <div class="note">1回目のZoomで、ここからお話しします</div>
+    <textarea id="wish"></textarea>
+  </section>
+
+  <!-- 4. お支払い -->
+  <section class="card">
+    <h2><span class="no">4</span>お支払いと確認</h2>
+    <div class="total"><span>お支払い金額 <small id="priceNote"></small></span><span><s id="regular"></s><b id="price"></b>円<small>（税込）</small></span></div>
+
+    <label class="q">ご希望のお支払い方法<span class="req">必須</span></label>
+    <div class="note">正式なご案内は、内容を確認したあとメールでお送りします。どちらも同じ金額です</div>
+    <div class="seg" id="pay">
+      <button type="button" data-v="銀行振込">銀行振込</button>
+      <button type="button" data-v="クレジットカード（PayPal）">クレジットカード（PayPal）</button>
+    </div>
+
+    <div class="confirm">
+      <b>お申し込みの前に</b>
+      <ul>
+        <li>このページで送っても、まだお支払いは発生しません。お支払いのご案内は、内容を確認したあとメールでお送りします</li>
+        <li>早割（55,000円）は、2026年12月15日（火）23:59までのお申し込みで、12月18日（金）までにお支払いいただいた方が対象です</li>
+        <li>カレンダー（PDF）は、2027年1月下旬までにお届けします。期間は2027年2月4日（立春）〜2028年2月3日です</li>
+        <li>Zoomは毎月30分×12回（2027年2月〜2028年1月）。受けられなかった月は、翌月まで繰り越せます。次の日程は毎回Zoomの最後に決めます</li>
+        <li>お客さま都合の途中解約・返金はお受けしていません。こちらの都合でご提供できなくなった場合は、残りの回数分をお返しします</li>
+        <li>生まれた時間がわからない方も作れます。カレンダーは、医療・法律・投資などの専門的な判断の代わりではなく、毎月の過ごし方を考える参考としてお使いください</li>
+        <li>海外で生まれた方は、いまは受付していません</li>
+      </ul>
+    </div>
+    <label class="check"><input type="checkbox" id="agree"><span>上の内容と<a href="https://satchan-cocoro.github.io/gw-present/legal.html" target="_blank" rel="noopener">特定商取引法に基づく表記</a>を確認し、入力内容に間違いがないことを確かめました</span></label>
+
+    <button type="button" class="btn" id="submitBtn">この内容で申し込む</button>
+    <div id="msg"></div>
+  </section>
+</div>
+
+<!-- 完了 -->
+<div class="wrap hide" id="doneArea">
+  <section class="card done">
+    <div class="mark">♡</div>
+    <h2 class="mincho">お申し込みを受け付けました！</h2>
+    <p>ありがとうございます。<br>入力していただいたメールアドレスに、受付の控えをお送りしました。</p>
+    <div class="box">
+      <b>このあとの流れ</b><br>
+      1. さっちゃんが内容を確認して、お支払いのご案内をメールでお送りします<br>
+      2. お支払いをお願いします<br>
+      3. 2027年1月下旬までに、カレンダー（PDF）と特典をお届けします<br>
+      4. 1回目のZoomの日程を決めて、2月からスタートです
+      <p style="margin-top:10px">受付番号：<b id="doneId"></b>／お支払い金額：<b id="doneTotal"></b></p>
+    </div>
+    <p style="font-size:13px">控えのメールが届かないときは、迷惑メールフォルダもご確認ください。</p>
+  </section>
+</div>
+
+<footer>
+  さっちゃん／髙橋さつき（公認心理師）<br>
+  <a href="https://satchan-cocoro.github.io/gw-present/legal.html" target="_blank" rel="noopener">特定商取引法に基づく表記・プライバシーポリシー</a>
+</footer>
+
+<script>
+/* 受け取り先（トリセツ鑑定書・エニアグラム予約と同じGASのウェブアプリ） */
+const GAS_URL = 'https://script.google.com/macros/s/AKfycbwIkp0d2L1W0BNilnNdWJIPYIylyg5YEdqcDI441WnePlP-HPuN6ffZBFqWIr0-bIfNeQ/exec';
+const REGULAR = 66000, EARLY = 55000, MAX_PEOPLE = 5;
+const EARLY_UNTIL = new Date('2026-12-15T23:59:59+09:00');   // 早割の申込締め切り（日本時間）
+
+const OPT = {
+  relation: ['夫','妻','子ども','父','母','きょうだい','その他'],
+  pref: ['北海道','青森県','岩手県','宮城県','秋田県','山形県','福島県','茨城県','栃木県','群馬県','埼玉県','千葉県','東京都','神奈川県','新潟県','富山県','石川県','福井県','山梨県','長野県','岐阜県','静岡県','愛知県','三重県','滋賀県','京都府','大阪府','兵庫県','奈良県','和歌山県','鳥取県','島根県','岡山県','広島県','山口県','徳島県','香川県','愛媛県','高知県','福岡県','佐賀県','長崎県','熊本県','大分県','宮崎県','鹿児島県','沖縄県']
+};
+
+const $ = function(id){ return document.getElementById(id); };
+const esc = function(s){ return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); };
+const yen = function(n){ return Number(n).toLocaleString('ja-JP'); };
+const FROM = (new URLSearchParams(location.search).get('from') || '').slice(0,32);
+const isEarly = function(){ return new Date() <= EARLY_UNTIL; };
+
+function options(list, first){
+  return '<option value="">' + (first || '選んでください') + '</option>' +
+    list.map(function(o){ return '<option>' + esc(o) + '</option>'; }).join('');
+}
+function seg(box, cb){
+  box.querySelectorAll('button').forEach(function(b){
+    b.onclick = function(){
+      box.querySelectorAll('button').forEach(function(x){ x.classList.toggle('on', x === b); });
+      if (cb) cb(b.dataset.v);
+    };
+  });
+}
+function segVal(box){ const b = box.querySelector('button.on'); return b ? b.dataset.v : ''; }
+
+/* 1人分の入力欄（1人目＝ご本人） */
+function addPerson(){
+  const n = document.querySelectorAll('.person').length;
+  if (n >= MAX_PEOPLE) return;
+  const me = n === 0;
+  const el = document.createElement('div');
+  el.className = 'person'; if (me) el.dataset.me = '1';
+  el.innerHTML =
+    '<div class="head"><b class="ttl"></b>' + (me ? '' : '<button type="button" class="rm">この人を消す</button>') + '</div>' +
+    '<label class="q">カレンダーに書くお名前<span class="req">必須</span></label>' +
+    '<div class="note">ニックネームでもOKです（例：さつき、パパ、○○くん）</div>' +
+    '<input type="text" class="pname">' +
+    (me ? '' : '<label class="q">ご本人との関係<span class="req">必須</span></label><select class="rel">' + options(OPT.relation) + '</select>') +
+    '<label class="q">生年月日<span class="req">必須</span></label>' +
+    '<input type="date" class="bday" min="1920-01-01">' +
+    '<label class="q">生まれた時間<span class="opt">わかれば</span></label>' +
+    '<div class="note">母子手帳に書いてある時間でOKです</div>' +
+    '<div class="timeRow"><input type="time" class="btime"><label><input type="checkbox" class="unknown">わからない</label></div>' +
+    '<label class="q">生まれた都道府県<span class="req">必須</span></label>' +
+    '<select class="pref">' + options(OPT.pref) + '</select>';
+  $('people').appendChild(el);
+  el.querySelector('.unknown').onchange = function(e){
+    const t = el.querySelector('.btime'); t.disabled = e.target.checked; if (e.target.checked) t.value = '';
+  };
+  if (!me) el.querySelector('.rm').onclick = function(){ el.remove(); refresh(); };
+  refresh();
+  if (!me) el.scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+function refresh(){
+  const ps = document.querySelectorAll('.person');
+  ps.forEach(function(el, i){ el.querySelector('.ttl').textContent = i === 0 ? 'ご本人' : 'ご家族 ' + i + '人目'; });
+  $('addBtn').classList.toggle('hide', ps.length >= MAX_PEOPLE);
+  const e = isEarly();
+  $('price').textContent = yen(e ? EARLY : REGULAR);
+  $('regular').textContent = e ? yen(REGULAR) + '円' : '';
+  $('priceNote').textContent = (e ? '（早割・12/15まで）' : '') + '（' + ps.length + '名で1冊）';
+}
+
+/* 送信 */
+function fail(text, el){
+  $('msg').innerHTML = '<div class="msg">' + esc(text) + '</div>';
+  if (el) el.scrollIntoView({behavior:'smooth', block:'center'});
+  return false;
+}
+
+function collect(){
+  const d = {
+    action: 'calendar', from: FROM,
+    name: $('name').value.trim(), email: $('email').value.trim(), sns: $('sns').value.trim(),
+    has: segVal($('has')), wish: $('wish').value.trim(),
+    pay: segVal($('pay')), agree: $('agree').checked, people: []
+  };
+  if (!d.name) return fail('お申込者さまのお名前を入力してください', $('name'));
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) return fail('メールアドレスの形式をご確認ください', $('email'));
+
+  const ps = document.querySelectorAll('.person');
+  for (let i = 0; i < ps.length; i++) {
+    const el = ps[i], who = i === 0 ? 'ご本人の' : 'ご家族' + i + '人目の';
+    const p = {
+      name: el.querySelector('.pname').value.trim(),
+      relation: i === 0 ? '本人' : el.querySelector('.rel').value,
+      birthday: el.querySelector('.bday').value,
+      birthtime: el.querySelector('.unknown').checked ? '' : el.querySelector('.btime').value,
+      birthpref: el.querySelector('.pref').value
+    };
+    if (!p.name) return fail(who + 'お名前を入力してください', el.querySelector('.pname'));
+    if (!p.relation) return fail(who + 'ご本人との関係を選んでください', el.querySelector('.rel'));
+    if (!p.birthday) return fail(who + '生年月日を入力してください', el.querySelector('.bday'));
+    if (!p.birthtime && !el.querySelector('.unknown').checked) return fail(who + '生まれた時間を入力するか、「わからない」にチェックしてください', el.querySelector('.btime'));
+    if (!p.birthpref) return fail(who + '生まれた都道府県を選んでください', el.querySelector('.pref'));
+    d.people.push(p);
+  }
+  if (!d.has) return fail('トリセツ鑑定書をお持ちかどうかを選んでください', $('has'));
+  if (!d.pay) return fail('ご希望のお支払い方法を選んでください', $('pay'));
+  if (!d.agree) return fail('確認事項のチェックをお願いします', $('agree'));
+  return d;
+}
+
+let sending = false;
+$('submitBtn').onclick = function(){
+  if (sending) return;
+  $('msg').innerHTML = '';
+  const d = collect();
+  if (!d) return;
+  sending = true;
+  const btn = $('submitBtn');
+  btn.disabled = true; btn.textContent = '送信しています…';
+  fetch(GAS_URL, { method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(d) })
+    .then(function(r){ return r.json(); })
+    .then(function(res){
+      sending = false; btn.disabled = false; btn.textContent = 'この内容で申し込む';
+      if (!res.ok) return fail(res.error || '送信できませんでした');
+      $('doneId').textContent = res.id;
+      $('doneTotal').textContent = yen(res.total) + '円（税込）' + (res.early ? '・早割' : '');
+      $('formArea').classList.add('hide'); $('doneArea').classList.remove('hide');
+      window.scrollTo({top:0, behavior:'smooth'});
+    })
+    .catch(function(err){
+      sending = false; btn.disabled = false; btn.textContent = 'この内容で申し込む';
+      fail('送信できませんでした。通信環境を確かめて、もう一度お試しください。（' + err.message + '）');
+    });
+};
+
+/* 起動 */
+seg($('pay'));
+seg($('has'), function(v){
+  $('giftYes').classList.toggle('hide', v !== '持っている');
+  $('giftNo').classList.toggle('hide', v !== '持っていない');
+});
+$('addBtn').onclick = addPerson;
+addPerson();
+</script>
+</body>
+</html>
