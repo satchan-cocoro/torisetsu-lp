@@ -144,7 +144,7 @@
       <b>お申し込みの前に</b>
       <ul>
         <li>このページで送っても、まだお支払いは発生しません。お支払いのご案内は、内容を確認したあとメールでお送りします</li>
-        <li>早割（55,000円）は、2026年12月15日（火）23:59までのお申し込みで、12月18日（金）までにお支払いいただいた方が対象です</li>
+        <li>早割（55,000円）は、2026年12月20日（日）23:59までのお申し込みで、12月23日（水）までにお支払いいただいた方が対象です</li>
         <li>カレンダー（PDF）は、2027年1月下旬までにお届けします。期間は2027年2月4日（立春）〜2028年2月3日です</li>
         <li>Zoomは毎月30分×12回（2027年2月〜2028年1月）。受けられなかった月は、翌月まで繰り越せます。次の日程は毎回Zoomの最後に決めます</li>
         <li>お客さま都合の途中解約・返金はお受けしていません。こちらの都合でご提供できなくなった場合は、残りの回数分をお返しします</li>
@@ -186,7 +186,7 @@
 /* 受け取り先（トリセツ鑑定書・エニアグラム予約と同じGASのウェブアプリ） */
 const GAS_URL = 'https://script.google.com/macros/s/AKfycbwIkp0d2L1W0BNilnNdWJIPYIylyg5YEdqcDI441WnePlP-HPuN6ffZBFqWIr0-bIfNeQ/exec';
 const REGULAR = 66000, EARLY = 55000, MAX_PEOPLE = 5;
-const EARLY_UNTIL = new Date('2026-12-15T23:59:59+09:00');   // 早割の申込締め切り（日本時間）
+const EARLY_UNTIL = new Date('2026-12-20T23:59:59+09:00');   // 早割の申込締め切り（日本時間）
 
 const OPT = {
   relation: ['夫','妻','子ども','父','母','きょうだい','その他'],
@@ -249,7 +249,7 @@ function refresh(){
   const e = isEarly();
   $('price').textContent = yen(e ? EARLY : REGULAR);
   $('regular').textContent = e ? yen(REGULAR) + '円' : '';
-  $('priceNote').textContent = (e ? '（早割・12/15まで）' : '') + '（' + ps.length + '名で1冊）';
+  $('priceNote').textContent = (e ? '（早割・12/20まで）' : '') + '（' + ps.length + '名で1冊）';
 }
 
 /* 送信 */
