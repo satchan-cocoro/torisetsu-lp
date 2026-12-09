@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027年 運気カレンダー｜毎月30分の作戦会議つき｜さっちゃん</title>
+<meta name="description" content="生まれた日の干支をもとにした12の運気で、2027年の「動くとき」と「整えるとき」を月ごとに。家族みんなの1年が1冊にまとまるカレンダーと、毎月30分の一対一Zoomのセットです。">
+<meta property="og:title" content="2027年 運気カレンダー｜毎月30分の作戦会議つき">
+<meta property="og:description" content="動くときと整えるときを、月ごとに。家族みんなの2027年が1冊にまとまるカレンダーです。">
+<meta property="og:image" content="https://satchan-cocoro.github.io/torisetsu-lp/calendar/img/hero.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1a2744; --navy-light:#2c3e6b; --gold:#c9a96e; --gold-pale:#faf5eb; --cream:#fdfaf4;
+  --text:#1a2744; --text-mid:#4a5568; --border:#e2d9c8;
+  --spring:#2f9e6a; --summer:#e8638c; --autumn:#b07a12; --winter:#4a6fd1;
+  --spring-t:#e3f3ea; --summer-t:#fce6ee; --autumn-t:#f5ecd9; --winter-t:#e6ecfa;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Zen Kaku Gothic New','Hiragino Sans',sans-serif;color:var(--text);background:var(--cream);line-height:1.9;font-size:16px;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--navy-light)}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+section{padding:64px 0}
+.mincho{font-family:'Shippori Mincho','Hiragino Mincho ProN',serif}
+.label{display:inline-block;font-size:13px;letter-spacing:.12em;color:var(--gold);font-weight:700;margin-bottom:6px}
+h2{font-family:'Shippori Mincho','Hiragino Mincho ProN',serif;font-size:26px;line-height:1.5;margin:0 0 24px;color:var(--navy)}
+p{margin:0 0 1.1em}
+.center{text-align:center}
+
+/* hero */
+.hero{position:relative;background:#eef3fb;padding:0}
+.hero .pic{width:100%}
+.hero .copy{padding:28px 22px 40px;max-width:720px;margin:0 auto}
+.hero .kicker{display:inline-block;background:var(--winter);color:#fff;border-radius:30px;padding:5px 16px;font-size:13px;letter-spacing:.06em}
+.hero h1{font-family:'Shippori Mincho','Hiragino Mincho ProN',serif;font-size:31px;line-height:1.45;margin:16px 0 12px;color:var(--navy)}
+.hero h1 em{font-style:normal;color:var(--winter)}
+.hero .lead{color:var(--text-mid);font-size:15px;margin-bottom:22px}
+@media(min-width:900px){
+  .hero{height:620px;overflow:hidden}
+  .hero .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}
+  .hero .copy{position:absolute;left:max(40px,calc(50% - 560px));top:50%;transform:translateY(-50%);width:470px;padding:0}
+  .hero h1{font-size:42px;text-shadow:0 0 12px #fff,0 0 22px #fff}
+  .hero .lead{text-shadow:0 0 8px #fff,0 0 14px #fff;color:var(--navy)}
+}
+
+.btn{display:block;width:100%;max-width:420px;margin:0 auto;text-align:center;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:17px 20px;border-radius:40px;box-shadow:0 6px 18px rgba(26,39,68,.22);letter-spacing:.04em}
+.btn small{display:block;font-weight:400;font-size:12px;opacity:.85;margin-top:2px}
+.hero .btn{margin:0}
+
+/* worry */
+.worry{background:#fff}
+.checks{list-style:none;padding:0;margin:0 0 24px}
+.checks li{position:relative;padding:14px 16px 14px 44px;background:var(--gold-pale);border-radius:12px;margin-bottom:10px}
+.checks li:before{content:"";position:absolute;left:16px;top:20px;width:16px;height:16px;border:2px solid var(--gold);border-radius:4px}
+
+/* seasons */
+.seasons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.season{border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.6}
+.season b{display:block;font-size:16px;margin-bottom:2px}
+.s1{background:var(--spring-t)} .s1 b{color:var(--spring)}
+.s2{background:var(--summer-t)} .s2 b{color:var(--summer)}
+.s3{background:var(--autumn-t)} .s3 b{color:var(--autumn)}
+.s4{background:var(--winter-t)} .s4 b{color:var(--winter)}
+.go-stay{display:flex;gap:10px;margin:18px 0}
+.go-stay div{flex:1;border:1px solid var(--border);background:#fff;border-radius:12px;padding:12px;text-align:center;font-size:14px}
+.go-stay b{display:block;font-size:20px;font-family:'Shippori Mincho',serif}
+.fig{margin:26px 0;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.06);background:#fff}
+
+/* story */
+.story{background:#fff}
+.quote{border-left:4px solid var(--winter);background:var(--winter-t);padding:16px 18px;border-radius:0 12px 12px 0;margin:20px 0}
+.notelink{display:block;border:1px solid var(--border);border-radius:12px;padding:14px 16px;text-decoration:none;background:var(--cream);font-size:14px;color:var(--text)}
+.notelink b{display:block;color:var(--navy);font-size:15px;margin-bottom:2px}
+
+/* contents */
+.samples{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+.samples figure{margin:0}
+.samples img{border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.08);background:#fff}
+.samples figcaption{font-size:12px;color:var(--text-mid);text-align:center;margin-top:6px}
+.list{padding:0;margin:0;list-style:none}
+.list li{padding:10px 0 10px 28px;border-bottom:1px dashed var(--border);position:relative}
+.list li:before{content:"◆";position:absolute;left:4px;color:var(--gold);font-size:12px;top:14px}
+
+/* zoom */
+.zoom{background:var(--navy);color:#fff}
+.zoom h2{color:#fff}
+.zoom .label{color:var(--gold)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:22px 0}
+.steps li{counter-increment:s;background:rgba(255,255,255,.08);border-radius:12px;padding:14px 16px 14px 58px;margin-bottom:10px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:700;text-align:center;line-height:28px}
+
+/* for */
+.for .checks li{background:#fff;border:1px solid var(--border)}
+
+/* price */
+.price{background:var(--gold-pale)}
+.card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:26px 22px;box-shadow:0 6px 22px rgba(0,0,0,.05)}
+.card h3{font-family:'Shippori Mincho',serif;font-size:21px;margin:0 0 4px;text-align:center;line-height:1.5}
+.card .subt{text-align:center;color:var(--text-mid);font-size:14px;margin-bottom:18px}
+.row{border-top:1px solid var(--border);padding:14px 0}
+.row .k{font-size:13px;color:var(--gold);font-weight:700;letter-spacing:.08em}
+.row ul{margin:4px 0 0;padding-left:1.2em}
+.yen{font-family:'Shippori Mincho',serif;font-size:22px}
+.early{display:block;background:var(--summer-t);border-radius:10px;padding:12px 14px;margin-top:8px}
+.early .yen{color:#c23f6c;font-size:28px;font-weight:700}
+.small{font-size:13px;color:var(--text-mid)}
+
+/* faq */
+.faq dl{margin:0}
+.faq dt{font-weight:700;padding:16px 0 4px 34px;position:relative;border-top:1px solid var(--border)}
+.faq dt:before{content:"Q";position:absolute;left:0;top:14px;font-family:'Shippori Mincho',serif;color:var(--gold);font-size:22px}
+.faq dd{margin:0 0 14px;padding-left:34px;color:var(--text-mid)}
+
+.last{background:#fff;text-align:center}
+footer{text-align:center;font-size:12px;color:var(--text-mid);padding:30px 20px 40px}
+footer a{color:var(--text-mid)}
+</style>
+</head>
+<body>
+
+<!-- 1. hero -->
+<header class="hero">
+  <img class="pic" src="img/hero.jpg" alt="冬から春へ変わる景色の中で、カレンダーを持つさっちゃんと、芽の出た鉢を持つりこさん">
+  <div class="copy">
+    <span class="kicker">2027年 運気カレンダー</span>
+    <h1 class="mincho">2027年、<br><em>動くとき</em>と<br><em>整えるとき</em>を、<br>月ごとに。</h1>
+    <p class="lead">家族みんなの1年が、1冊でわかる。<br>毎月30分の作戦会議つきのカレンダーです。</p>
+    <a class="btn" href="#price">くわしく見る</a>
+  </div>
+</header>
+
+<!-- 2. worry -->
+<section class="worry">
+  <div class="wrap">
+    <span class="label">こんなこと、ありませんか</span>
+    <h2>年末になると、<br>「来年の運勢」が気になるけれど…</h2>
+    <ul class="checks">
+      <li>「来年は控えめに」と言われて、動くのをためらってしまう</li>
+      <li>がんばりどきが分からなくて、毎年、年の途中で息切れする</li>
+      <li>家族とペースが合わなくて、ぶつかることが多い</li>
+      <li>うまくいかない月があると、「私がダメだから」と思ってしまう</li>
+    </ul>
+    <p>それ、あなたのせいではないかもしれません。<br>運気は「1年」だけでなく、<b>「1か月ごと」にも巡っている</b>からです。</p>
+  </div>
+</section>
+
+<!-- 3. month -->
+<section>
+  <div class="wrap">
+    <span class="label">年ではなく、月で見る</span>
+    <h2>12の運気には、<br>「季節」があります</h2>
+    <p>生まれた日の干支をもとにした12の運気。<br>開始から整理まで、12の段階でぐるっと一周します。</p>
+    <div class="seasons">
+      <div class="season s1"><b>春</b>開始・成長・決定<br>種をまいて、芽を伸ばす</div>
+      <div class="season s2"><b>夏</b>休止・人気・変化<br>いちばん目立つ。でも、ゆれやすい</div>
+      <div class="season s3"><b>秋</b>再開・財産・充実<br>実りを受け取る</div>
+      <div class="season s4"><b>冬</b>背信・辛抱・整理<br>手放して、土を整える</div>
+    </div>
+    <div class="fig"><img src="img/wheel.jpg" alt="12の運気の輪" loading="lazy"></div>
+    <p>そして、それぞれの運気を2つに分けています。</p>
+    <div class="go-stay">
+      <div><b style="color:var(--spring)">GO</b>動くとき</div>
+      <div><b style="color:var(--winter)">STAY</b>整えるとき</div>
+    </div>
+    <p>この巡りは、1年ごとにも、1か月ごとにもあります。<br>だから、<b>「冬の年」の中にも「春の月」がある</b>んです。</p>
+  </div>
+</section>
+
+<!-- 4. story -->
+<section class="story">
+  <div class="wrap">
+    <span class="label">実際の1年で見ると</span>
+    <h2>いちばん動いた年は、<br>運気の「冬」だった</h2>
+    <p>AIらぼオーナーのりこさん。2026年は、脱サラして、法人化して、出した教材がたくさんの方に届いた1年でした。</p>
+    <p>でも運気で見ると、2026年は<b>冬の「整理」の年</b>。</p>
+    <div class="quote">月ごとに並べてみると、冬の年の中に、<b>7月から9月の「春の3か月」</b>がありました。<br>りこさんが教材を発売して、ぐんぐん伸びたのは、ちょうどこの時期です。</div>
+    <div class="fig"><img src="img/riko2026.jpg" alt="りこさんの2026年 月の運気と出来事" loading="lazy"></div>
+    <p>年だけ見ていたら「今年は冬だから、大きく動かないでおこう」と止まっていたかもしれません。<br>月まで見ると、踏むところとゆるめるところが分かります。</p>
+    <a class="notelink" href="https://note.com/satchan_1989/n/nf46e586f24de" target="_blank" rel="noopener"><b>りこさんの2026年を、月の運気でふり返った記事 →</b>note「いちばん動いた年は、運気の「冬」だった」</a>
+  </div>
+</section>
+
+<!-- 5. contents -->
+<section>
+  <div class="wrap">
+    <span class="label">カレンダーの中身</span>
+    <h2>家族みんなの2027年が、<br>1冊にまとまります</h2>
+    <div class="samples">
+      <figure><img src="img/s_cover.jpg" alt="見本：表紙" loading="lazy"><figcaption>表紙（その年の運気）</figcaption></figure>
+      <figure><img src="img/s_family.jpg" alt="見本：家族の1年" loading="lazy"><figcaption>家族の1年</figcaption></figure>
+      <figure><img src="img/s_month.jpg" alt="見本：毎月のページ" loading="lazy"><figcaption>毎月のページ</figcaption></figure>
+      <figure><img src="img/s_monthfam.jpg" alt="見本：家族のみんなの今月" loading="lazy"><figcaption>家族のみんなの今月</figcaption></figure>
+    </div>
+    <p class="small center">※見本は、りこさんご家族のカレンダーです（ご了承をいただいて掲載しています）</p>
+    <ul class="list">
+      <li>あなたの運気のリズム（5年分の波と、2027年の月の波）</li>
+      <li>家族の1年（家族全員の12か月が、1枚の表でわかる）</li>
+      <li>毎月のページ（今月のテーマ・意識すること・行動のヒント・振り返り欄）</li>
+      <li>家族のみんなの今月（「今月パパは整える月なんだな」がわかる）</li>
+      <li>方位の使い方と、毎月の家族の吉方位</li>
+      <li>巻末に、毎日の運気（1か月1枚×12枚）</li>
+      <li>手帳に貼れる、小さいサイズの毎日の運気</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. zoom -->
+<section class="zoom">
+  <div class="wrap">
+    <span class="label">毎月30分の作戦会議</span>
+    <h2>「来年の運勢」より、<br>「来年の使い方」</h2>
+    <p>私が大事にしているのは、当たる・当たらないより、<br>「じゃあ、今月どう過ごす？」です。</p>
+    <p>だから、毎月30分、私と一対一でお話しする時間をつけました。</p>
+    <ol class="steps">
+      <li>先月どうだったかを、一緒にふり返る</li>
+      <li>今月のテーマを確認する</li>
+      <li>今月やってみることを、ひとつだけ決める</li>
+    </ol>
+    <p>これを12か月。カレンダーを「読んで終わり」にしないための30分です。</p>
+  </div>
+</section>
+
+<!-- 7. for -->
+<section class="for">
+  <div class="wrap">
+    <span class="label">こんな方に</span>
+    <h2>2027年を、<br>自分のペースで進みたい方へ</h2>
+    <ul class="checks">
+      <li>来年こそ、何か新しいことを始めたい</li>
+      <li>がんばりどきと、休みどきを知りたい</li>
+      <li>家族それぞれのペースの違いを知って、ぶつかる回数を減らしたい</li>
+      <li>毎年、年の途中で息切れしてしまう</li>
+      <li>「トリセツ鑑定書」を受け取って、来年の動き方も知りたくなった</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 8. price -->
+<section class="price" id="price">
+  <div class="wrap">
+    <span class="label">ご案内</span>
+    <div class="card">
+      <h3>2027年 運気カレンダー</h3>
+      <div class="subt">〜毎月30分の作戦会議つき〜</div>
+
+      <div class="row"><div class="k">内容</div>
+        <ul>
+          <li>2027年 運気カレンダー（PDF・ご本人＋ご家族4人まで）</li>
+          <li>手帳に貼れる、毎日の運気（PDF）</li>
+          <li>毎月30分の一対一Zoom × 12回（2027年2月〜2028年1月）<br><span class="small">受けられなかった月は、翌月まで繰り越しOK。次の日程は毎回Zoomの最後に決めます</span></li>
+        </ul>
+        <p class="small" style="margin:8px 0 0">※2027年の運気は、2月4日の立春から切り替わります。カレンダーも2月4日〜2028年2月3日の1年分です。<br>※カレンダーと特典は、1月下旬までにお届けします。</p>
+      </div>
+
+      <div class="row"><div class="k">特典</div>
+        <ul>
+          <li>「トリセツ鑑定書」をお持ちでない方：あなたの性質がわかる「プチ鑑定書」</li>
+          <li>「トリセツ鑑定書」をお持ちの方：鑑定書をもとにした「2026年の振り返り」</li>
+        </ul>
+      </div>
+
+      <div class="row"><div class="k">料金</div>
+        <div><span class="yen">66,000円</span>（税込）</div>
+        <span class="early">早割 <span class="yen">55,000円</span>（税込）<br><span class="small">12月20日（日）23:59までにお申し込みいただき、12月23日（水）までにお支払いいただいた方が対象です。</span></span>
+      </div>
+
+      <div class="row"><div class="k">お支払い</div>
+        銀行振込・カード一括（PayPal）<br><span class="small">どちらも同じ金額です。</span>
+      </div>
+
+      <div class="row"><div class="k">募集人数</div>
+        10名さま<br><span class="small">一人ずつ、私が手で確かめながらお作りするので、この人数までにしています。</span>
+      </div>
+
+      <div class="row" style="padding-bottom:4px">
+        <a class="btn" href="apply/">申し込みページへ<small>送っただけでは、お支払いは発生しません</small></a>
+        <p class="small center" style="margin:12px 0 0">内容を確認して、お支払いのご案内をメールでお送りします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. faq -->
+<section class="faq">
+  <div class="wrap">
+    <span class="label">よくある質問</span>
+    <h2>気になること</h2>
+    <dl>
+      <dt>運気や占いのことを、何も知らなくても使えますか？</dt>
+      <dd>はい。毎月のページに、今月のテーマ・意識すること・行動のヒントを書いています。毎月のZoomで、一緒に読み解いていくので安心してください。</dd>
+      <dt>生まれた時間がわからなくても作れますか？</dt>
+      <dd>はい、作れます。わかる方は、母子手帳に書いてある時間でOKです。</dd>
+      <dt>家族は何人まで入れられますか？</dt>
+      <dd>ご本人と、ご家族4人までです。家族それぞれの運気が、同じカレンダーに並びます。</dd>
+      <dt>いつ届きますか？</dt>
+      <dd>カレンダーと特典は、1月下旬までにPDFでお届けします。Zoomは2027年2月から始まります。</dd>
+      <dt>途中でやめることはできますか？</dt>
+      <dd>お客さま都合の途中解約・返金はお受けしていません。こちらの都合でご提供できなくなった場合は、残りの回数分をお返しします。</dd>
+    </dl>
+    <p class="small" style="margin-top:20px">カレンダーは、医療・法律・投資などの専門的な判断の代わりではなく、毎月の過ごし方を考える参考としてお使いください。</p>
+  </div>
+</section>
+
+<!-- 10. last -->
+<section class="last">
+  <div class="wrap">
+    <h2>あなたの2027年は、<br>どんな季節から始まるのか。</h2>
+    <p>冬に整えたものは、ちゃんと春に効いてきます。<br>一緒に、のぞいてみませんか。</p>
+    <a class="btn" href="apply/">申し込みページへ<small>早割は12月20日（日）23:59まで</small></a>
+  </div>
+</section>
+
+<footer>
+  <a href="https://satchan-cocoro.github.io/gw-present/legal.html" target="_blank" rel="noopener">特定商取引法に基づく表記</a><br>
+  © さっちゃん
+</footer>
+
+</body>
+</html>
